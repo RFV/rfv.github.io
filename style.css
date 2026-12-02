@@ -11,7 +11,7 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  background-image: url('img/ropes.jpg');
+  background-image: url('img/ropes2.jpg');
   display: flex;
   justify-content: center;
   align-items: center;
@@ -49,7 +49,7 @@ a {
 }
 
 .Z {
-  content: url("img/Z32_kleur.png");
+  content: url("img/Z32_kleur_in.png");
   height: 40px;
 }
 
