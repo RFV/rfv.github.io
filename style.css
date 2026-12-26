@@ -11,7 +11,7 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
-  background-image: url('img/ropes2.jpg');
+  background-image: url('img/ropes2_inv.jpg');
   display: flex;
   justify-content: center;
   align-items: center;
@@ -49,7 +49,7 @@ a {
 }
 
 .Z {
-  content: url("img/Z32_kleur_in.png");
+  content: url("img/z.png");
   height: 40px;
 }
 
@@ -95,5 +95,6 @@ V {
 
 #wordflash span.active {
   color: #ffff00 !important;
-  background: rgba(255, 255, 0, 0.12);
+  /* background: rgba(255, 255, 0, 0.12); */
+  background: rgba(0, 0, 0);
 }
